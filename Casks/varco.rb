@@ -1,9 +1,9 @@
 cask "varco" do
   arch arm: "arm64", intel: "x86_64"
 
-  version "0.8.0"
-  sha256 arm:   "86260bff52bbd78e1274ccda38df2c2a6a4bdbbdaa792cf1787e683d04a81c9c",
-         intel: "5626fa3ac6726e6fff97d8e5b398e618a624a073dbad97941062870d47b6a2c1"
+  version "0.9.0"
+  sha256 arm:   "1ebf21c67e3d54b8f84a1178d613080a3ecebdc88e99b8aa4c4119385a0c8e75",
+         intel: "9a8ee36044bafd0a14950ac628b7c12ecaa39d0d22cbee772ca1cd0e6b559143"
 
   url "https://github.com/rempairamore/VARCO/releases/download/v#{version}/VARCO-#{version}-#{arch}.pkg"
   name "VARCO"
