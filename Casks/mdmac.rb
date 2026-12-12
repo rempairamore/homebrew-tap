@@ -1,7 +1,7 @@
 cask "mdmac" do
   # Updated by the Release workflow in rempairamore/MDMAc (the first release replaces the placeholder sha256)
-  version "1.2.0"
-  sha256 "65fd795638beab4f0b18845c2094f79494ca7812667be2a9d0f3f73bd18ae0f2"
+  version "1.2.1"
+  sha256 "0289ab8f34b0d6aaa266d0fc64ca239f20d8919ffe23770ca6e50c859181928e"
 
   url "https://github.com/rempairamore/MDMAc/releases/download/v#{version}/MDMAc_v#{version}.dmg"
   name "MDMAc"
